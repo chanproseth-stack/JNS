@@ -1,0 +1,132 @@
+/* loading page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  background-color: aliceblue;
+}
+.loading-btn {
+  max-width: 250px;
+  padding: 15px 20px;
+  font-size: clamp(14px, 2vw, 18px);
+  cursor: pointer;
+}
+.loading {
+  width: 100%;
+  max-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 50px;
+  margin-top: 80px;
+}
+.brand {
+  align-items: center;
+  display: block;
+  justify-content: center;
+  padding-top: 20px;
+}
+.brand img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  object-fit: contain;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#followme {
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: hwb(230 15% 51%);
+  padding: 20px;
+  color: #ffffff;
+  display: inline-flex;
+  border: 1px;
+  transition: all 0.9s ease;
+}
+#followme:hover {
+  background-color: lch(65.36% 48.23 258.81);
+  transition: 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 0px 10px 2px oklab(48.732% -0.03518 -0.16979);
+  transform: scale(1.05);
+}
+
+#followme .arrow {
+  display: inline-flex;
+  position: relative;
+  left: 5px;
+  transition: 0.3s ease;
+}
+#followme:hover .arrow {
+  transform: translatex(10px);
+}
+/*navbar*/
+
+.navbar {
+  display: flex;
+  justify-self: space-between;
+  width: 100%;
+  padding: 10px, 30px;
+  align-items: center;
+  gap: 90px;
+  background: linear-gradient(to right, #05057b, hsl(198, 72%, 54%));
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-bar img {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+  margin: 10px;
+}
+
+.nav-bar h1 {
+  font-size: 15px;
+  color: hsl(208, 84%, 93%);
+}
+.khmer {
+  font-size: 10.9px;
+  color: #000000;
+}
+.pipstyle {
+  display: flex;
+  object-fit: contain;
+  margin: 15px;
+  border-radius: 24px;
+  background-color: #daeeff;
+  padding: 10px;
+  width: 84%;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  flex-direction: column;
+  gap: 13px;
+  text-align: center;
+}
+.pipstyle img {
+  width: 8.5rem;
+  border-radius: 20px;
+}
+
+.parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 17px;
+  width: 100%;
+  padding: 5px;
+}

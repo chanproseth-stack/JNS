@@ -1,0 +1,139 @@
+ nav{
+    display: inline-flex;
+    gap: 50px;
+    padding: 10px; 
+    background-color: lab(49.42% -2.39 -37.61);
+    width:890px;
+    position: relative;
+    left: 25%;
+    border-radius: 24px;
+    border-spacing: 50px;
+    position: flex;
+    border-inline: 5px;
+    position: relative;
+    left: 15%;
+   margin-top: 100px;
+   padding: 15px;
+   transition: all 0.3s ease;
+    
+ }
+ nav a{
+    text-decoration: none;
+    color: #060101;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding : 10px 20px;
+    border-radius: px;
+
+
+ }
+ nav a:hover{
+    color: oklab(81.404% -0.00954 -0.06891);
+    background-color: hsl(231, 76%, 52%);
+    border-radius: 24px;
+    border-style: hidden;
+    border-color: hsl(0, 82%, 67%);
+    transform: scale(1.05);
+    display: inline-flex;
+    padding: 10px 20px;
+ }
+body{
+    background:linear-gradient(#466ad9, #72c6df, #46a3d9);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 5px;
+    padding: 5px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-size: 28px;
+
+}
+.logo{
+    position: relative;
+    right: 70%;
+    width: 150px;
+    height: auto;
+    display: inline-flex;
+}
+.pipe{
+    
+    width: 300px;
+    height: 350px;
+    margin-top: 50px;
+    border-radius: 50px;
+    transition: transform 0.5s ease;
+}
+.pipe:hover{
+    
+    transition: all 0.5s ease;
+    box-shadow: 0 0 20px hwb(233 5% 10% / 0.965);
+    display: inline-flex;
+    transform: translateY(-10px); 
+
+}
+.image-container{
+  display: inline-flex;
+  gap:85px;
+  margin-left: 90px;
+}
+.curly{
+   border-radius: 50px;
+   width: 300px;
+   height: 350px;
+   margin-top: 50px;
+   transition: transform 0.5s ease;
+
+}
+.curly:hover{
+     
+    transition: all 0.5s ease;
+    box-shadow: 0 0 20px hwb(233 5% 10% / 0.965);
+    display: inline-flex;
+    transform: translateY(-10px); 
+    cursor: pointer;
+}
+.fitting{
+   border-radius: 50px;
+   width: 300px;
+   height: 350px;
+   margin-top: 50px;
+   transition: transform 0.5s ease;
+}
+.fitting:hover{
+  transition: all 0.5s ease;
+    box-shadow: 0 0 20px hwb(233 5% 10% / 0.965);
+    display: inline-flex;
+    transform: translateY(-10px); 
+    cursor: pointer;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-menu{
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    background-color: #1212b7;
+    min-width: 200px;
+    padding: 10px;
+    flex-direction: column;
+    border-radius: 24px;
+    box-shadow: #4646d8;
+}
+.dropdown:hover .dropdown-menu{
+    display: flex;
+}
+.dropdown-menu{
+    display: block;
+    padding: 12px;
+}
+.dropdown a:hover{
+ background-color: #466ad9;
+}
